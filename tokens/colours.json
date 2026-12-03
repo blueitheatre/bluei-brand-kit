@@ -1,0 +1,31 @@
+{
+  "$source": "Generated from tokens/tokens.json by scripts/build-tokens.mjs. Do not edit by hand.",
+  "ink": {
+    "value": "#000814",
+    "role": "Darkest brand navy. Default dark page/canvas background (photographic backgrounds and the guideline gradient panels). Listed as Primary in guidelines v1.1."
+  },
+  "navy": {
+    "value": "#002152",
+    "role": "BLUE01. Logo and wordmark colour, app icon tile, brand panels. Primary in v1.0."
+  },
+  "blue": {
+    "value": "#0070C6",
+    "role": "BLUE02. Interactive elements, buttons, links, large text. Staging icon tile. Never small body text on dark (4.0:1 on ink)."
+  },
+  "light-blue": {
+    "value": "#61C9FF",
+    "role": "BLUE03. Accent and glow; text/UI on dark only (fails on white, 1.9:1). App icon surround colour."
+  },
+  "label-tint": {
+    "value": "#B5D4F4",
+    "role": "Labels and captions on dark surfaces (guidelines section 5)."
+  },
+  "white": {
+    "value": "#FFFFFF",
+    "role": "Text on dark, the mark on icon tiles."
+  },
+  "black": {
+    "value": "#000000",
+    "role": "Text on light, single-colour print."
+  }
+}

@@ -1,0 +1,114 @@
+/* Generated from tokens/tokens.json by scripts/build-tokens.mjs. Do not edit by hand. */
+
+:root {
+  --bluei-ink: #000814;
+  --bluei-navy: #002152;
+  --bluei-blue: #0070C6;
+  --bluei-light-blue: #61C9FF;
+  --bluei-label-tint: #B5D4F4;
+  --bluei-white: #FFFFFF;
+  --bluei-black: #000000;
+  --bluei-gradient-full: radial-gradient(ellipse 50% 89% at 88% 87%, #61C9FF 0%, #0070C6 24%, #002152 52%, #000814 100%);
+  --bluei-gradient-glow: radial-gradient(ellipse 24% 43% at 93% 92%, #61C9FF 0%, #0070C6 26%, #002152 58%, #000814 100%);
+  --bluei-gradient-flat: #000814;
+  --bluei-icon-tile: #002152;
+  --bluei-icon-tile-staging: #0070C6;
+  --bluei-icon-mark: #FFFFFF;
+  --bluei-icon-surround: #61C9FF;
+  --bluei-font-family-sans: "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bluei-font-family-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --bluei-font-weight-regular: 400;
+  --bluei-font-weight-medium: 500;
+  --bluei-font-weight-bold: 700;
+  --bluei-font-size-xs: 0.75rem;
+  --bluei-font-size-sm: 0.875rem;
+  --bluei-font-size-md: 1rem;
+  --bluei-font-size-lg: 1.25rem;
+  --bluei-font-size-xl: 1.5rem;
+  --bluei-font-size-2xl: 2rem;
+  --bluei-font-size-3xl: 2.5rem;
+  --bluei-font-size-4xl: 3.5rem;
+  --bluei-font-line-height-tight: 1.15;
+  --bluei-font-line-height-normal: 1.5;
+  --bluei-space-0: 0;
+  --bluei-space-1: 4px;
+  --bluei-space-2: 8px;
+  --bluei-space-3: 12px;
+  --bluei-space-4: 16px;
+  --bluei-space-5: 24px;
+  --bluei-space-6: 32px;
+  --bluei-space-7: 48px;
+  --bluei-space-8: 64px;
+  --bluei-radius-sm: 4px;
+  --bluei-radius-md: 8px;
+  --bluei-radius-lg: 12px;
+  --bluei-radius-full: 999px;
+  --bluei-shadow-light-1: 0 1px 2px rgba(0, 8, 20, 0.08), 0 1px 3px rgba(0, 8, 20, 0.12);
+  --bluei-shadow-light-2: 0 4px 12px rgba(0, 8, 20, 0.12);
+  --bluei-shadow-glow: 0 0 24px rgba(97, 201, 255, 0.35);
+  --bluei-motion-duration-fast: 120ms;
+  --bluei-motion-duration-base: 200ms;
+  --bluei-motion-duration-slow: 320ms;
+  --bluei-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Theme: dark is the default */
+  color-scheme: dark;
+  --bluei-bg: #000814;
+  --bluei-surface: #0A1628;
+  --bluei-surface-raised: #12223A;
+  --bluei-surface-brand: #002152;
+  --bluei-border: #1E3150;
+  --bluei-border-strong: #2C4570;
+  --bluei-text: #FFFFFF;
+  --bluei-text-secondary: #B5D4F4;
+  --bluei-text-muted: #8FA3BF;
+  --bluei-link: #61C9FF;
+  --bluei-accent: #61C9FF;
+  --bluei-focus-ring: #61C9FF;
+  --bluei-action: #0070C6;
+  --bluei-action-hover: #005DA6;
+  --bluei-action-pressed: #004A85;
+  --bluei-on-action: #FFFFFF;
+  --bluei-danger: #FF5C5C;
+  --bluei-success: #3DD68C;
+  --bluei-warning: #FDB022;
+  --bluei-info: #61C9FF;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bluei-bg: #FFFFFF;
+  --bluei-surface: #F2F7FC;
+  --bluei-surface-raised: #ECF3FB;
+  --bluei-surface-brand: #002152;
+  --bluei-border: #C8D3E0;
+  --bluei-border-strong: #8FA3BF;
+  --bluei-text: #000814;
+  --bluei-text-secondary: #002152;
+  --bluei-text-muted: #4A6488;
+  --bluei-link: #0070C6;
+  --bluei-accent: #0070C6;
+  --bluei-focus-ring: #0070C6;
+  --bluei-action: #0070C6;
+  --bluei-action-hover: #005DA6;
+  --bluei-action-pressed: #002152;
+  --bluei-on-action: #FFFFFF;
+  --bluei-danger: #B42318;
+  --bluei-success: #067647;
+  --bluei-warning: #B54708;
+  --bluei-info: #0070C6;
+}
+
+/* Opt-in base styles: add class="bluei" to <body>. */
+.bluei {
+  background: var(--bluei-bg);
+  color: var(--bluei-text);
+  font-family: var(--bluei-font-family-sans);
+  font-size: var(--bluei-font-size-md);
+  line-height: var(--bluei-font-line-height-normal);
+}
+.bluei a { color: var(--bluei-link); }
+.bluei :focus-visible { outline: 2px solid var(--bluei-focus-ring); outline-offset: 2px; }
+.bluei-bg-full { background: var(--bluei-gradient-full), var(--bluei-gradient-flat); }
+.bluei-bg-glow { background: var(--bluei-gradient-glow), var(--bluei-gradient-flat); }
+.bluei-bg-flat { background: var(--bluei-gradient-flat); }
