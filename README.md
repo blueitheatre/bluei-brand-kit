@@ -1,6 +1,6 @@
 # Blue-i brand kit
 
-Colours, backgrounds, type and logos for anything carrying the Blue-i brand: apps, web pages, slides, screens and signage. **[See it rendered](index.html)**, or once GitHub Pages is on, at this repo's Pages URL.
+Colours, backgrounds, type and logos for anything carrying the Blue-i brand: apps, web pages, slides, screens and signage. **[See it rendered](https://blueitheatre.github.io/bluei-brand-kit/).**
 
 ## The brand in five lines
 
