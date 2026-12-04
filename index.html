@@ -38,6 +38,11 @@
   .themes > section { background: var(--bluei-bg); color: var(--bluei-text); border-radius: var(--bluei-radius-lg); padding: var(--bluei-space-5); border: 1px solid var(--bluei-border); }
   .logo-tile { border-radius: var(--bluei-radius-md); padding: var(--bluei-space-5); display: grid; place-items: center; height: 140px; }
   .logo-tile img { max-height: 80px; max-width: 100%; }
+  .icons { display: grid; gap: var(--bluei-space-5); grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); align-items: start; }
+  .icons figure { margin: 0; }
+  .icons img.tile { width: 120px; height: 120px; border-radius: 26px; display: block; }
+  .icons figcaption { margin-top: var(--bluei-space-2); }
+  .tab { display: flex; gap: var(--bluei-space-3); align-items: center; height: 120px; }
 </style>
 </head>
 <body class="bluei">
@@ -70,6 +75,16 @@
     <div class="logo-tile" style="background:var(--bluei-ink)"><img src="logos/group-lockup-white.svg" alt=""></div>
     <div class="logo-tile" style="background:#fff"><img src="logos/mark-navy.svg" alt=""></div>
     <div class="logo-tile" style="background:var(--bluei-navy)"><img src="logos/mark-white.svg" alt=""></div>
+  </div>
+
+  <h2>App icons</h2>
+  <p class="label" style="margin-top:0">Every app uses the same tile and the same white mark at the same size and position. One object, drawn around the mark in light blue <span class="mono">#61C9FF</span>, says what the app is.</p>
+  <div class="icons">
+    <figure><img class="tile" src="icons/support-i.svg" alt="Support-i app icon"><figcaption><b>Support-i</b><br><span class="muted">Production: navy tile, headset</span></figcaption></figure>
+    <figure><img class="tile" src="icons/support-i-staging.svg" alt="Support-i staging app icon"><figcaption><b>Support-i staging</b><br><span class="muted">Test builds: mid-blue tile</span></figcaption></figure>
+    <figure><div class="tab"><img src="icons/support-i-favicon.svg" width="32" height="32" alt="Support-i favicon at 32px"><img src="icons/support-i-favicon.svg" width="16" height="16" alt="Support-i favicon at 16px"></div><figcaption><b>Favicon</b><br><span class="muted">Small-size cut, 32 and 16px</span></figcaption></figure>
+    <figure><img class="tile" src="icons/template.svg" alt="Blank app icon template"><figcaption><b>Template</b><br><span class="muted">Start a new icon here</span></figcaption></figure>
+    <figure><img class="tile" src="icons/template-staging.svg" alt="Blank staging app icon template"><figcaption><b>Staging template</b><br><span class="muted">Same, for test builds</span></figcaption></figure>
   </div>
 
 </main>

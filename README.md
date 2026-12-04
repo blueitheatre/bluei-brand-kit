@@ -34,6 +34,7 @@ CMYK values are references only. Confirm against your print vendor's profile.
 | Just the hexes | [`tokens/colours.json`](tokens/colours.json) |
 | Background images | [`backgrounds/`](backgrounds/): SVG, plus 1920×1080 and 3840×2160 PNG |
 | Logos | [`logos/`](logos/): the mark and the Blue-i Group lockup in navy, white and black SVG |
+| App icons | [`icons/`](icons/): a worked example (Support-i) and blank templates |
 
 ## Using it on the web
 
@@ -88,6 +89,20 @@ Text on all three: white headlines, `#B5D4F4` captions.
 | **Flat dark** | Tables, dense lists, forms. The default | `.bluei-bg-flat` | `backgrounds/flat-dark.*` |
 
 The glow always sits bottom-right. The CSS gradients are tuned for roughly 16:9 areas. For other shapes, use the SVG with `background-size: cover`.
+
+## App icons
+
+Each app icon is the full Blue-i mark, unchanged, on a square tile, with one object drawn around it that says what the app is (a headset for support, a clock for scheduling, a calendar for planning).
+
+| | Rule |
+|---|---|
+| Tile | Navy `#002152` for production. Mid blue `#0070C6` for staging and test builds, picked by build configuration. Never red or green: those mean status |
+| Mark | White, from `logos/mark-white.svg`, at the same size and position in every app. Start from [`icons/template.svg`](icons/template.svg), which has it in place |
+| Object | One per app, in light blue `#61C9FF`, with one stroke weight across the set. Keep it around the mark, not over it |
+| Favicon | At 16–32px the full icon turns to mush, so make a small-size cut: thicker strokes, simpler shapes. Test it in a real browser tab |
+| Corners | Draw the tile square; the platform rounds it. For the web, round it yourself (about 22% of the width) |
+
+Worked example: [`icons/support-i.svg`](icons/support-i.svg), its [staging tile](icons/support-i-staging.svg) and [favicon](icons/support-i-favicon.svg).
 
 ## Typography
 
