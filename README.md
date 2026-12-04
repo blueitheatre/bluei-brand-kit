@@ -102,7 +102,9 @@ Each app icon is the full Blue-i mark, unchanged, on a square tile, with one obj
 | Favicon | At 16–32px the full icon turns to mush, so make a small-size cut: thicker strokes, simpler shapes. Test it in a real browser tab |
 | Corners | Draw the tile square; the platform rounds it. For the web, round it yourself (about 22% of the width) |
 
-Worked example: [`icons/support-i.svg`](icons/support-i.svg), its [staging tile](icons/support-i-staging.svg) and [favicon](icons/support-i-favicon.svg).
+Every app icon in use is in [`icons/`](icons/), each with a `-staging` version: sign-in (gatehouse), Van-i driver (steering wheel), Support-i (headset), events planner (calendar), transport (box truck), Crew-i (clock face), requests (clipboard), LED-i Bench (LED tiles), LED calculator (calculator) and show stream (video camera). Before drawing a new one, check its object can't be mistaken for any of these, including at 29px. The [page](https://blueitheatre.github.io/bluei-brand-kit/#app-icons) shows them side by side.
+
+Worked example with a favicon cut: [`icons/support-i.svg`](icons/support-i.svg), its [staging tile](icons/support-i-staging.svg) and [favicon](icons/support-i-favicon.svg).
 
 ## Typography
 

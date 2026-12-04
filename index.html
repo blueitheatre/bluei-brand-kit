@@ -42,6 +42,9 @@
   .icons figure { margin: 0; }
   .icons img.tile { width: 120px; height: 120px; border-radius: 26px; display: block; }
   .icons figcaption { margin-top: var(--bluei-space-2); }
+  h3 { font-size: var(--bluei-font-size-lg); margin: var(--bluei-space-6) 0 var(--bluei-space-2); }
+  .strip { display: flex; flex-wrap: wrap; gap: var(--bluei-space-4); align-items: center; }
+  .strip img { border-radius: 22%; }
   .tab { display: flex; gap: var(--bluei-space-3); align-items: center; height: 120px; }
 </style>
 </head>
@@ -77,7 +80,7 @@
     <div class="logo-tile" style="background:var(--bluei-navy)"><img src="logos/mark-white.svg" alt=""></div>
   </div>
 
-  <h2>App icons</h2>
+  <h2 id="app-icons">App icons</h2>
   <p class="label" style="margin-top:0">Every app uses the same tile and the same white mark at the same size and position. One object, drawn around the mark in light blue <span class="mono">#61C9FF</span>, says what the app is.</p>
   <div class="icons">
     <figure><img class="tile" src="icons/support-i.svg" alt="Support-i app icon"><figcaption><b>Support-i</b><br><span class="muted">Production: navy tile, headset</span></figcaption></figure>
@@ -86,6 +89,25 @@
     <figure><img class="tile" src="icons/template.svg" alt="Blank app icon template"><figcaption><b>Template</b><br><span class="muted">Start a new icon here</span></figcaption></figure>
     <figure><img class="tile" src="icons/template-staging.svg" alt="Blank staging app icon template"><figcaption><b>Staging template</b><br><span class="muted">Same, for test builds</span></figcaption></figure>
   </div>
+
+  <h3>Every app icon in use</h3>
+  <p class="muted" style="margin-top:0">Check a new icon against these before drawing it: its object must not read as any of them, including at small sizes.</p>
+  <div class="icons">
+    <figure><img class="tile" src="icons/sign-in.svg" alt="Sign-in app icon"><figcaption><b>Sign-in</b><br><span class="muted">Castle gatehouse</span></figcaption></figure>
+    <figure><img class="tile" src="icons/van-i-driver.svg" alt="Van-i driver app icon"><figcaption><b>Van-i driver</b><br><span class="muted">Steering wheel</span></figcaption></figure>
+    <figure><img class="tile" src="icons/support-i.svg" alt="Support-i app icon"><figcaption><b>Support-i</b><br><span class="muted">Headset</span></figcaption></figure>
+    <figure><img class="tile" src="icons/events-planner.svg" alt="Events planner app icon"><figcaption><b>Events planner</b><br><span class="muted">Calendar</span></figcaption></figure>
+    <figure><img class="tile" src="icons/transport.svg" alt="Transport app icon"><figcaption><b>Transport</b><br><span class="muted">Box truck, rear</span></figcaption></figure>
+    <figure><img class="tile" src="icons/crew-i.svg" alt="Crew-i app icon"><figcaption><b>Crew-i</b><br><span class="muted">Clock face</span></figcaption></figure>
+    <figure><img class="tile" src="icons/requests.svg" alt="Requests app icon"><figcaption><b>Requests</b><br><span class="muted">Clipboard</span></figcaption></figure>
+    <figure><img class="tile" src="icons/led-i-bench.svg" alt="LED-i Bench app icon"><figcaption><b>LED-i Bench</b><br><span class="muted">LED tiles</span></figcaption></figure>
+    <figure><img class="tile" src="icons/led-calculator.svg" alt="LED calculator app icon"><figcaption><b>LED calculator</b><br><span class="muted">Calculator</span></figcaption></figure>
+    <figure><img class="tile" src="icons/show-stream.svg" alt="Show stream app icon"><figcaption><b>Show stream</b><br><span class="muted">Video camera</span></figcaption></figure>
+  </div>
+  <p class="label">At 29px (iOS Settings and Spotlight)</p>
+  <div class="strip"><img src="icons/sign-in.svg" width="29" height="29" alt="Sign-in at 29px" title="Sign-in"><img src="icons/van-i-driver.svg" width="29" height="29" alt="Van-i driver at 29px" title="Van-i driver"><img src="icons/support-i.svg" width="29" height="29" alt="Support-i at 29px" title="Support-i"><img src="icons/events-planner.svg" width="29" height="29" alt="Events planner at 29px" title="Events planner"><img src="icons/transport.svg" width="29" height="29" alt="Transport at 29px" title="Transport"><img src="icons/crew-i.svg" width="29" height="29" alt="Crew-i at 29px" title="Crew-i"><img src="icons/requests.svg" width="29" height="29" alt="Requests at 29px" title="Requests"><img src="icons/led-i-bench.svg" width="29" height="29" alt="LED-i Bench at 29px" title="LED-i Bench"><img src="icons/led-calculator.svg" width="29" height="29" alt="LED calculator at 29px" title="LED calculator"><img src="icons/show-stream.svg" width="29" height="29" alt="Show stream at 29px" title="Show stream"></div>
+  <p class="label">Staging tiles</p>
+  <div class="strip"><img src="icons/sign-in-staging.svg" width="60" height="60" alt="Sign-in staging" title="Sign-in staging"><img src="icons/van-i-driver-staging.svg" width="60" height="60" alt="Van-i driver staging" title="Van-i driver staging"><img src="icons/support-i-staging.svg" width="60" height="60" alt="Support-i staging" title="Support-i staging"><img src="icons/events-planner-staging.svg" width="60" height="60" alt="Events planner staging" title="Events planner staging"><img src="icons/transport-staging.svg" width="60" height="60" alt="Transport staging" title="Transport staging"><img src="icons/crew-i-staging.svg" width="60" height="60" alt="Crew-i staging" title="Crew-i staging"><img src="icons/requests-staging.svg" width="60" height="60" alt="Requests staging" title="Requests staging"><img src="icons/led-i-bench-staging.svg" width="60" height="60" alt="LED-i Bench staging" title="LED-i Bench staging"><img src="icons/led-calculator-staging.svg" width="60" height="60" alt="LED calculator staging" title="LED calculator staging"><img src="icons/show-stream-staging.svg" width="60" height="60" alt="Show stream staging" title="Show stream staging"></div>
 
 </main>
 <template id="ui">
